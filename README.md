@@ -6,6 +6,14 @@ CSS with no JavaScript, analytics, forms, or sign-in.
 
 Support contact: `papayamedley.app@gmail.com`
 
+## Planned release disclosure work
+
+The backend's [retention and purchase disclosure plan](https://github.com/mfadoul/mangogarage-backend/blob/main/docs/RETENTION_AND_PURCHASE_DISCLOSURE_PLAN.md)
+coordinates updates to `privacy.html` and `delete-account.html` with the iOS
+manifest/in-app wording and deployed backend behavior. Draft and availability
+notices stay accurate until retention decisions and production acceptance are
+complete. This plan does not publish policy changes.
+
 ## Pages
 
 The app and App Store listing link to these paths, so keep them stable:
