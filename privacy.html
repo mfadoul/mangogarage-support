@@ -25,10 +25,10 @@
 
     <main id="main-content">
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: November 21, 2026 · Release-review draft</p>
+      <p class="meta">Effective: November 27, 2026 · Private testing</p>
 
-      <aside class="notice" aria-label="Draft notice">
-        <p><strong>Not yet a public-release policy.</strong> Mango Garage is in private development testing. This document describes the intended current behavior, but it must receive final provider, retention, App Store disclosure, and legal review before the public release. The public version will retain this URL and show its effective date.</p>
+      <aside class="notice" aria-label="Availability notice">
+        <p><strong>Private testing.</strong> Mango Garage has not been publicly released. This policy covers private testing and explains planned purchase and account-deletion behavior where those features are not yet available. Paid Cloud Assist purchases and in-app Cloud Assist account deletion remain unavailable.</p>
       </aside>
 
       <h2 id="in-short">Your data, your control</h2>
@@ -54,11 +54,11 @@
       <p>The Cloud Assist upload does not include the original photo files or your phone's current location. Photo coordinates can be used separately on your device with Apple Maps to rank nearby stations when you allow location use; they are not included in the Gemini request. Selected photos can still visibly contain personal information, payment fragments, license plates, faces, or location clues. Review photos before sending and do not include information that is unnecessary for fuel analysis.</p>
       <p>Cloud Assist asks you to sign in with Apple, which creates a Mango Garage account through Google's Firebase. The account keeps track of your five starter scans and any future purchases. Mango Garage does not ask for your Apple Account name or email address for this.</p>
       <p>The service keeps an account record with your account identifier and how many scans you have used, plus limited service logs that do not contain your photos. Mango Garage does not persist the uploaded photo files; Google's handling is described below. The values a scan returned (such as station, address, date, odometer, and purchase amounts) can be reused for 24 hours so retrying does not use another scan. After that, the result becomes eligible for automatic database cleanup, which is asynchronous rather than immediate.</p>
-      <p><strong>Release verification pending:</strong> cleanup timestamps and migration tooling are implemented in source. Existing-record migration, database deletion policies, and observed cleanup must still be verified before this draft becomes the public-release policy.</p>
+      <p>Automatic database cleanup is enabled for temporary retry and usage-control records. Expired-record cleanup has been observed in both test and private production environments. Cleanup can take additional time after the logical expiration; it is not immediate.</p>
 
       <h2 id="purchases">Purchases</h2>
-      <p>Paid Cloud Assist scans are not on sale yet. When scan packs or a subscription are offered, Apple handles the payment through In-App Purchase. Mango Garage never sees your payment card, Apple Account name, or email address.</p>
-      <p>So that a purchase reaches the right Cloud Assist account, the service gives your account a random purchase code. The app attaches it to each purchase, and Apple includes it in the purchase record that Apple signs. The code doesn't identify you to Apple.</p>
+      <p>Paid Cloud Assist scans are not on sale yet. When scan packs or a subscription are offered, Apple handles the payment through In-App Purchase. Mango Garage does not receive your payment-card details. The app does not request your Apple Account name or email for Cloud Assist; Firebase separately handles the Apple sign-in identity.</p>
+      <p>So that a purchase reaches the right Cloud Assist account, the service gives your account a random purchase code. The app attaches it to each purchase, and Apple includes it in the purchase record that Apple signs. It links the purchase to your Mango Garage account; it is not your name or email address.</p>
       <p>After you buy or use Restore Purchases, the app sends Apple's signed purchase record to the Mango Garage service, which checks Apple's signature and adds the scans to your account. Apple also tells the service about renewals, expirations, billing problems, and refunds. The service keeps your scan balance and subscription period, and a record of each purchase: Apple's purchase number, the product, its dates, whether it was refunded, and the scans it added. These records contain no photos or fuel values and are used to credit and restore purchases, apply refunds, prevent fraud, and answer support questions.</p>
 
       <h2 id="weather-and-places">Weather and nearby-place lookups</h2>
@@ -69,24 +69,24 @@
       <h2>Why information is used</h2>
       <p>Local information is used to provide recordkeeping, calculations, charts, reminders, backup, export, and import. Cloud Assist information is used only to provide and protect the requested analysis, enforce reasonable-use limits, prevent abuse, operate the service, and investigate reliability or security problems.</p>
       <p>Mango Garage does not sell personal information, does not share your records with advertisers, does not show third-party ads or use ad tracking, and does not use your photos or records to train AI models.</p>
-      <p>Google processes Cloud Assist photos for Mango Garage under its Google Cloud terms, which say Google won't use them to train or fine-tune AI models without our permission. To run the service, Google may keep a request briefly: inputs can be cached for up to 24 hours, and prompts may be logged to detect abuse. Mango Garage doesn't turn on Google features that keep requests longer.</p>
+      <p>Google processes Cloud Assist photos for Mango Garage under its Google Cloud terms, which say Google won't use them to train or fine-tune AI models without our permission. To run the service, Google may keep a request briefly: inputs, outputs and related data can be cached for up to 24 hours, and prompts may be logged to detect abuse under Google's applicable service terms. Mango Garage does not enable optional request/response logging or saved model sessions. See <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention">Google's data-retention documentation</a>.</p>
       <p>Your confirmation authorizes the particular Cloud Assist upload shown in the app. It does not authorize advertising, sale of your information, unrelated model training, or automatic upload of other photos. You can decline and enter the fuel event manually.</p>
 
       <h2>Service providers</h2>
       <ul>
-        <li><strong>Google</strong> (Gemini AI and Firebase) processes Cloud Assist photos, sign-in, and account records, in the United States.</li>
+        <li><strong>Google</strong> (Gemini AI and Firebase) processes Cloud Assist photos, sign-in, and account records. Mango Garage's backend and database are hosted in the United States. Gemini uses Google's global endpoint, which does not guarantee processing or caching only in the United States; see <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations">Google's location documentation</a>.</li>
         <li><strong>Apple</strong> provides Sign in with Apple, weather, nearby places, and In-App Purchase payments.</li>
       </ul>
-      <p>These providers handle information only to provide the features described here. Mango Garage will keep this list current and confirm it before public release.</p>
+      <p>These providers process information for the features described here under their applicable service and privacy terms.</p>
 
       <h2>Retention and deletion</h2>
       <p>Local app data remains on your device until you delete it, delete the app, or restore or replace it using a backup you control. The app provides a separately confirmed <strong>Delete Local Mango Garage Data</strong> action in Settings to remove on-device vehicle records, photos, and saved full-size photos while leaving app preferences and Cloud Assist access unchanged. Deleting the app does not itself guarantee deletion of an optional Cloud Assist account record.</p>
       <p>Deleting your Cloud Assist account removes your scan balances, including unused purchased scans. It does not cancel a subscription with Apple; cancel that in your Apple Account settings. Purchase records are retained for refunds, accounting, and fraud prevention. They keep Apple's transaction references and an opaque historical account reference after the active account is removed. These records are pseudonymous, not anonymous.</p>
-      <p><strong>Purchase-retention policy pending:</strong> the retention duration, its starting event, and any required exceptions must be approved and implemented before public release. No finite purchase-record deletion schedule is active based on this draft. Deleting your Cloud Assist account from the app is not available yet; see <a href="delete-account.html">Delete Cloud Assist account</a> for what it will do.</p>
+      <p>Purchase records are kept while your Cloud Assist account or access remains active. After account deletion, they become eligible for deletion seven years after the later of account deletion and the end of your subscriptions, except while a documented legal hold applies. Non-expiring scan-pack access remains valid until account deletion. A daily cleanup process checks eligibility; deletion is asynchronous. A verified renewal can postpone eligibility, and unresolved subscription-end evidence must be checked before deletion. A small pseudonymous record of closure, subscription-end facts and any legal hold is kept with the retained purchase records. This is Mango Garage's business retention policy, not a statement that law requires seven years. Deleting your Cloud Assist account from the app is not available yet; see <a href="delete-account.html">Delete Cloud Assist account</a> for what it will do.</p>
 
       <h2>Your choices and contact</h2>
       <p>You may use manual recordkeeping without Cloud Assist. You can choose whether to add widgets, attach photos, use precise location for nearby search, look up weather or let photo locations be used for it, keep full-size photos on your device, share an export, or sign in with Apple for Cloud Assist.</p>
-      <p>For privacy questions during private testing, contact <a href="mailto:papayamedley.app@gmail.com?subject=Mango%20Garage%20Privacy">papayamedley.app@gmail.com</a>. Do not send photos, credentials, tokens, or raw account identifiers by email. The final public policy will identify the applicable privacy-contact and request-verification process.</p>
+      <p>For privacy questions during private testing, contact <a href="mailto:papayamedley.app@gmail.com?subject=Mango%20Garage%20Privacy">papayamedley.app@gmail.com</a>. Do not send photos, credentials, tokens, or raw account identifiers by email. We will explain how to verify a request securely before requesting account-specific details; do not include them in your initial message.</p>
     </main>
 
     <footer>

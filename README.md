@@ -6,13 +6,16 @@ CSS with no JavaScript, analytics, forms, or sign-in.
 
 Support contact: `papayamedley.app@gmail.com`
 
-## Planned release disclosure work
+## Retention disclosure checkpoint
 
 The backend's [retention and purchase disclosure plan](https://github.com/mfadoul/mangogarage-backend/blob/main/docs/RETENTION_AND_PURCHASE_DISCLOSURE_PLAN.md)
 coordinates updates to `privacy.html` and `delete-account.html` with the iOS
-manifest/in-app wording and deployed backend behavior. Draft and availability
-notices stay accurate until retention decisions and production acceptance are
-complete. This plan does not publish policy changes.
+manifest/in-app wording and deployed backend behavior. The November 27, 2026
+private-testing policy incorporates the owner-approved finite purchase retention
+schedule and observed temporary-record cleanup. Availability notices remain:
+paid purchases and in-app Cloud Assist account deletion are not yet enabled.
+The public release and exact App Store privacy answers require separate signed
+release acceptance. Terms remain a separate release-review draft.
 
 ## Pages
 
