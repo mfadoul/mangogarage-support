@@ -78,17 +78,33 @@
       <h2>Why information is used</h2>
       <p>Local information is used to provide recordkeeping, calculations, charts, reminders, backup, export, and import. Cloud Assist information is used only to provide and protect the requested analysis, enforce reasonable-use limits, prevent abuse, operate the service, and investigate reliability or security problems.</p>
       <p>Mango Garage does not sell personal information, does not share your records with advertisers, does not show third-party ads or use ad tracking, and does not use your photos or records to train AI models.</p>
-      <p>Google processes Cloud Assist photos for Mango Garage under its Google Cloud terms, which say Google won't use them to train or fine-tune AI models without our permission. To run the service, Google may keep a request briefly: inputs, outputs and related data can be cached for up to 24 hours, and prompts may be logged to detect abuse under Google's applicable service terms. Mango Garage does not enable optional request/response logging or saved model sessions. See <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention">Google's data-retention documentation</a>.</p>
+      <p>Google processes Cloud Assist photos for Mango Garage under its Google Cloud terms, which say Google won't use them to train or fine-tune AI models without our permission. To run the service, Google may keep a request briefly: inputs, outputs and related data can be cached for up to 24 hours, and Google checks prompts automatically for abuse. Prompts it flags for review can be kept for up to 90 days. Mango Garage does not enable optional request/response logging or saved model sessions. See <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention">Google's data-retention documentation</a>.</p>
       <p>Your confirmation authorizes the particular Cloud Assist upload shown in the app. It does not authorize advertising, sale of your information, unrelated model training, or automatic upload of other photos. You can decline and enter the fuel event manually.</p>
 
       <h2>Service providers</h2>
       <ul>
-        <li><strong>Google</strong> (Gemini AI and Firebase) processes Cloud Assist photos, sign-in, and account records. Firebase App Check helps confirm that requests come from the genuine Mango Garage app. Mango Garage's backend and database are hosted in the United States. Gemini uses Google's global endpoint, which does not guarantee processing or caching only in the United States; see <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations">Google's location documentation</a>. App Check is also a Google global service.</li>
+        <li><strong>Google</strong> (Gemini AI and Firebase) processes Cloud Assist photos, sign-in, and account records. It also helps confirm that requests come from the genuine Mango Garage app. The Firebase sign-in software in the app sends Google limited technical information, such as the app and software version, that isn't linked to you. Mango Garage's backend and database are hosted in the United States. Gemini uses Google's global endpoint, which does not guarantee processing or caching only in the United States; see <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations">Google's location documentation</a>. The check for genuine app requests also runs in Google locations around the world.</li>
         <li><strong>Apple</strong> provides Sign in with Apple, weather, nearby places, and In-App Purchase payments.</li>
       </ul>
       <p>These providers process information for the features described here under their applicable service and privacy terms.</p>
 
       <h2 id="retention">Retention and deletion</h2>
+      <table>
+        <thead><tr><th scope="col">Information</th><th scope="col">How long it's kept</th></tr></thead>
+        <tbody>
+          <tr><td>Records and photos on your device</td><td>Until you delete them or delete the app</td></tr>
+          <tr><td>Photos sent for a scan</td><td>Not saved by Mango Garage. Google can cache request data for up to 24 hours, and can keep prompts for up to 90 days if it flags them for an abuse review</td></tr>
+          <tr><td>The values a scan returned</td><td>24 hours, so a retry doesn't use another scan; then deleted automatically</td></tr>
+          <tr><td>Records that enforce usage limits</td><td>About 1 to 7 days, then deleted automatically</td></tr>
+          <tr><td>Service logs, which don't contain your photos</td><td>30 days</td></tr>
+          <tr><td>Cloud Assist account and scan balances</td><td>Until you delete the account</td></tr>
+          <tr><td>Sign-in record held by Google's Firebase</td><td>Until you delete the account; Google then removes it within 180 days</td></tr>
+          <tr><td>Purchase records</td><td>Seven years after the later of account deletion and the end of your subscriptions, except under a legal hold</td></tr>
+          <tr><td>Starter-scan record that prevents repeat free scans</td><td>As long as the starter offer exists, even after account deletion</td></tr>
+          <tr><td>Recovery backups of the service's database</td><td>Up to 7 more days</td></tr>
+        </tbody>
+      </table>
+      <p>Automatic deletion can take a little longer than the times shown. The details are below.</p>
       <p>Local app data remains on your device until you delete it, delete the app, or restore or replace it using a backup you control. The app provides a separately confirmed <strong>Delete Local Mango Garage Data</strong> action in Settings to remove on-device vehicle records, photos, and saved full-size photos while leaving app preferences and Cloud Assist access unchanged. Deleting the app does not itself guarantee deletion of an optional Cloud Assist account record.</p>
       <p>Deleting your Cloud Assist account removes your scan balances, including unused purchased scans. It does not cancel a subscription with Apple; cancel that in your Apple Account settings. Purchase records are retained for refunds, accounting, and fraud prevention. They keep Apple's transaction references and an opaque historical account reference after the active account is removed. These records are pseudonymous, not anonymous.</p>
       <p>Deleting your account also deletes its Firebase sign-in record. Google says it removes that data from its live and backup systems within 180 days, and that it keeps IP addresses logged at sign-in for a few weeks. See <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</p>
@@ -101,8 +117,8 @@
 
       <h2>Your choices and contact</h2>
       <p>You may use manual recordkeeping without Cloud Assist. You can choose whether to add widgets, attach photos, use precise location for nearby search, look up weather or let photo locations be used for it, keep full-size photos on your device, share an export, or sign in with Apple for Cloud Assist.</p>
-      <p>For privacy questions during private testing, contact <a href="mailto:papayamedley.app@gmail.com?subject=Mango%20Garage%20Privacy">papayamedley.app@gmail.com</a>. Do not send photos, credentials, tokens, or raw account identifiers by email. We will explain how to verify a request securely before requesting account-specific details; do not include them in your initial message.</p>
-      <p>Depending on where you live, you may have additional rights to access, correct, or delete your information, or to learn how it is processed. Contact us at the same address to ask. We may need to verify a request before acting on it.</p>
+      <p>For privacy questions, contact <a href="mailto:papayamedley.app@gmail.com?subject=Mango%20Garage%20Privacy">papayamedley.app@gmail.com</a>. Do not send photos, credentials, tokens, or raw account identifiers by email. We will explain how to verify a request securely before requesting account-specific details; do not include them in your initial message.</p>
+      <p>Depending on where you live, you may have additional rights to access, correct, or delete your information, or to learn how it is processed. Contact us at the same address to ask. We aim to reply within one week. We may need to verify a request before acting on it.</p>
 
       <h2 id="changes">Changes to this policy</h2>
       <p>We may update this policy when the app or the law changes. We'll post the updated policy on this page with a new date. Before a material change to how Cloud Assist handles your data takes effect, we'll give notice suited to the change where required.</p>
