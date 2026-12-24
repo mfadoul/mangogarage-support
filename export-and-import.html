@@ -25,51 +25,64 @@
 
     <main id="main-content">
       <h1>Export, backup, and import</h1>
-      <p class="lede">Mango Garage gives you a complete local archive for backup and restore, a PDF report to print or share, and a guided import for a fuel spreadsheet you already keep.</p>
+      <p class="lede">Make a full backup, create a PDF report to print or share, or bring in a fuel spreadsheet you already keep. None of these needs an account, and nothing is uploaded to us.</p>
 
-      <h2>Where to find it</h2>
-      <p>Tap <strong>Report</strong> or <strong>Backup</strong> above your list of cars on the Garage page; each opens its own page. For one car, open it and choose <strong>Report for This Car</strong> under <strong>More for This Car</strong> or from its <strong>+</strong> menu. To import a file, open <strong>Settings → Your Data → Export, Backup &amp; Import</strong>, which holds everything. On a new phone with no cars yet, tap <strong>Restore a backup or import a spreadsheet</strong> on the Garage page.</p>
-
-      <h2>Choose the right file</h2>
       <table>
-        <thead><tr><th scope="col">Need</th><th scope="col">Use</th><th scope="col">Important limit</th></tr></thead>
+        <thead><tr><th scope="col">You want to</th><th scope="col">Use</th></tr></thead>
         <tbody>
-          <tr><td>Complete local backup or restore</td><td>Versioned ZIP archive</td><td>The only intended full round trip; it can retain relationships, photos, and other local record data.</td></tr>
-          <tr><td>A printable summary of one or more cars</td><td>PDF report</td><td>For reading, printing, or sharing; it cannot be imported back.</td></tr>
-          <tr><td>Bring an existing fuel table into one vehicle</td><td>Guided CSV, XLSX, or ODS import</td><td>Imports selected raw values after preview; it does not import formulas, charts, photos, or arbitrary columns.</td></tr>
+          <tr><td>Keep a safe copy, or move to a new phone</td><td><a href="#backup">Backup</a></td></tr>
+          <tr><td>Print or share a car's history</td><td><a href="#report">Report (PDF)</a></td></tr>
+          <tr><td>Bring in fill-ups from a spreadsheet</td><td><a href="#spreadsheet">Spreadsheet import</a></td></tr>
         </tbody>
       </table>
 
-      <h2>Backup (ZIP)</h2>
-      <p>A full backup of your cars, records, and photos. Photos are kept at full resolution unless you turn on <strong>Reduce image resolution</strong>, which makes a much smaller file; the line under the switch shows the size either way. Turn on <strong>Protect with a password</strong> to encrypt it. The page shows when you last made a backup.</p>
-
-      <h2>Report (PDF)</h2>
-      <p>A printable report that covers all of your active cars unless you open <strong>Cars</strong> to choose some, and all dates unless you pick a range: each car's photo and details, a summary, the current battery's age and warranty, fuel economy and fuel price charts, and tables of fill-ups and tire pressure checks, including whether each check was taken before or after driving. Several cars start with a one-page summary. Receipt and pump photos are never included. The VIN shows only its last six characters unless you turn on <strong>Show full VIN</strong>, and you can leave out car photos. The report is created on your phone; nothing is uploaded.</p>
-
-      <h2>Guided spreadsheet import</h2>
+      <h2 id="backup">Back up your garage</h2>
       <ol>
-        <li>Tap <strong>Import a File…</strong> and choose a CSV, XLSX, or ODS file. Choosing a Mango Garage ZIP instead restores that backup.</li>
-        <li>Choose the destination vehicle and review recognized columns or suggested mappings.</li>
-        <li>Confirm units and preview ready and skipped rows.</li>
-        <li>Import only the selected raw values.</li>
+        <li>On the Garage page, tap <strong>Backup</strong>.</li>
+        <li>To encrypt the file, turn on <strong>Protect with a password</strong>. For a much smaller file, turn on <strong>Reduce image resolution</strong>.</li>
+        <li>Tap <strong>Create Backup</strong>, then <strong>Save or Share Backup</strong>, and save it somewhere safe outside your phone, such as iCloud Drive or a computer.</li>
       </ol>
-      <p>Duplicate records are skipped rather than overwritten. Mango Garage recomputes its own derived values after import so an edited spreadsheet formula does not become authoritative vehicle data.</p>
-
-      <h2>Current limits</h2>
+      <p>A backup holds every car, record, and photo on your device. Check that the file is where you saved it before you rely on it.</p>
       <ul>
-        <li>Import reads CSV files and the first worksheet of an XLSX or ODS workbook. If a workbook cannot be read, export its first worksheet as CSV and try again.</li>
-        <li>A spreadsheet does not restore all Mango Garage record types and is not a replacement for a ZIP archive.</li>
-        <li>Always verify a newly created backup or export in the destination you chose before relying on it.</li>
-        <li>A backup isn't encrypted unless you turn on <strong>Protect with a password</strong>. Without a password, anyone with the file can open it and see your records and photos, including any photo locations, so keep it somewhere only you can reach.</li>
-        <li>A password-protected backup (a <code>.mgbackup</code> file) can only be restored in Mango Garage, with its password: tap <strong>Import a File…</strong>, choose it, and enter the password. Keep the password in a password manager. If it's lost, the backup can't be opened, and Mango Garage can't recover it.</li>
-        <li>Your Data and the backup screen show when you last saved or shared a backup. If it's been a while, the Garage page reminds you; tap <strong>Not Now</strong> to hide the reminder for a month.</li>
+        <li><strong>Without a password,</strong> anyone with the file can open it and see your records and photos, including where photos were taken.</li>
+        <li><strong>With a password,</strong> only Mango Garage can open the file, and only with that password. If you lose it, the backup can't be opened, and we can't recover it. A password manager is a good place to keep it.</li>
+      </ul>
+      <p>If you haven't backed up in a while, the Garage page reminds you. Tap <strong>Not Now</strong> to hide the reminder for a month.</p>
+
+      <h2 id="restore">Restore a backup or move to a new phone</h2>
+      <ol>
+        <li>If you have no cars yet, tap <strong>Restore a backup or import a spreadsheet</strong> on the Garage page. Otherwise, open <strong>Settings → Export, Backup &amp; Import</strong>.</li>
+        <li>Tap <strong>Import a File…</strong> and choose your backup.</li>
+        <li>If it has a password, enter it.</li>
+      </ol>
+      <p>Records you already have are skipped, not replaced.</p>
+      <p><strong>Scans aren't in a backup.</strong> Your Cloud Assist scans and subscription belong to your Cloud Assist account. On a new phone, open the Store and continue with the same Apple Account to see them. Restoring a backup never adds or removes scans.</p>
+
+      <h2 id="report">Create a report</h2>
+      <ol>
+        <li>On the Garage page, tap <strong>Report</strong>. For one car, open it and choose <strong>Report for This Car</strong> under <strong>More for This Car</strong>.</li>
+        <li>Choose the cars and dates, or leave them as they are to include everything for your active cars.</li>
+        <li>Tap <strong>Create Report</strong>, then preview or share it.</li>
+      </ol>
+      <p>The report has each car's photo and details, a summary, the battery's age and warranty, fuel economy and price charts, and tables of fill-ups and tire checks. It's useful for your files, or for the next owner when you sell.</p>
+      <p>Receipt and pump photos are never included. The report shows only the last six characters of the VIN unless you turn on <strong>Show full VIN</strong>, and you can leave out car photos. A report is for reading; it can't be imported back.</p>
+
+      <h2 id="spreadsheet">Import a fuel spreadsheet</h2>
+      <p>You can import CSV, Excel (.xlsx), and OpenDocument (.ods) files. Each import adds fill-ups to one car, so add the car first.</p>
+      <ol>
+        <li>Open <strong>Settings → Export, Backup &amp; Import</strong>, tap <strong>Import a File…</strong>, and choose the file.</li>
+        <li>Choose the car and check which column goes with each value.</li>
+        <li>Check the units, then look over the preview. It shows which rows are ready and which will be skipped.</li>
+        <li>Import the rows that are ready.</li>
+      </ol>
+      <ul>
+        <li>Only the first sheet of a workbook is read. If a file can't be read, save that sheet as CSV and try again.</li>
+        <li>Fill-ups you already have are skipped, and nothing is replaced.</li>
+        <li>Formulas, charts, and photos aren't imported. Mango Garage works out MPG itself from the values you import.</li>
       </ul>
 
-      <h2>Backups do not contain scan credits</h2>
-      <p>A backup restores local vehicle records and photos. It does not restore Cloud Assist identity, starter eligibility, subscription periods, purchased-pack balances or Apple purchase ownership. Those are verified separately by the backend after sign-in. Importing an old backup or deleting and recreating an account cannot reset introductory eligibility or duplicate paid credits.</p>
-
-      <h2>Get help</h2>
-      <p>For a non-sensitive export or import question, contact <a href="mailto:papayamedley.app@gmail.com?subject=Mango%20Garage%20Export%20or%20Import">papayamedley.app@gmail.com</a>. Do not attach vehicle photos, backups, or account credentials unless a future support process specifically asks you to do so through a secure channel.</p>
+      <h2 id="get-help">Get help</h2>
+      <p>If something doesn't work, email <a href="mailto:papayamedley.app@gmail.com?subject=Mango%20Garage%20Export%20or%20Import">papayamedley.app@gmail.com</a>. Tell us what kind of file it is and what the app says. Please don't attach backups, spreadsheets, or photos.</p>
     </main>
 
     <footer>
