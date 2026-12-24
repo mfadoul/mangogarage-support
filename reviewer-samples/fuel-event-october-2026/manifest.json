@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Existing maintainer-selected images, header metadata removed for review ZIP without re-encoding pixels",
+  "files": [
+    {
+      "file": "01-pump-display.jpg",
+      "sha256": "6785b7672fc97ff46dc3c043d1f000291bcc008a0657d35e06b6195de5e00c06",
+      "preparedSha256": "facc80d5114cf323cf67aaaff876717574f7bbe11a3694a47c9e0296a315715b",
+      "width": 3213,
+      "height": 5712,
+      "bytes": 4759394,
+      "preparedBytes": 4751376
+    },
+    {
+      "file": "02-odometer.jpg",
+      "sha256": "c6130b3cb683a7f9368b667e5f5a70fc968fe1c7faae3cfde21f4caa5067ea8e",
+      "preparedSha256": "55ea6ba93a9032a7c8c798c1721946e61b6c581539f0dd4b88ac80dc470d0bbb",
+      "width": 4032,
+      "height": 2268,
+      "bytes": 1817472,
+      "preparedBytes": 1809974
+    },
+    {
+      "file": "03-trip-display.jpg",
+      "sha256": "e2a46102a2536392737fbd97bcf34d4385b9d1498f8ac5ccbfb967ff6328012e",
+      "preparedSha256": "a56bf5f8a7e2cc498c841fd4643d27bf44991ec0fb43e9218d2e740c4817afff",
+      "width": 4032,
+      "height": 2268,
+      "bytes": 2024199,
+      "preparedBytes": 2017344
+    }
+  ]
+}

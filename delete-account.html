@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mango Garage Cloud Assist account and device-local data deletion information.">
+  <title>Delete Cloud Assist Account or Local Data — Mango Garage</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="page">
+    <header>
+      <a class="brand" href="index.html" aria-label="Mango Garage support home">
+        <span class="brand-mark" aria-hidden="true">▰</span><span>Mango Garage</span>
+      </a>
+      <nav aria-label="Support navigation">
+        <a href="help.html">Using the app</a>
+        <a href="index.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="export-and-import.html">Export and import</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <h1>Delete Cloud Assist access or local data</h1>
+      <p class="lede">Cloud Assist identity and local vehicle data are deliberately separate. Each deletion action has a different scope, and neither silently triggers the other.</p>
+
+      <aside class="notice" aria-label="Availability notice">
+        <p><strong>Release-review draft.</strong> Mango Garage is not publicly released. The in-app deletion flow is implemented, but availability depends on the installed build and backend configuration; signed release and production acceptance remain pending. This page describes its intended scope. Please don't send account details by email.</p>
+      </aside>
+
+      <h2>What Cloud Assist deletion removes</h2>
+      <p>When enabled, deletion removes your Cloud Assist account and its records: your active account records and scan balances (including unused purchased scans and any remaining subscription scans), and the scan results kept to protect retries. Deleted paid scans cannot be restored to a new account. The minimal introductory-eligibility record described below preserves prior introductory usage; it does not restore deleted paid balances.</p>
+      <p>A record of each purchase is kept for refunds, accounting, and fraud prevention. It holds Apple's purchase references, the product, its dates, whether it was refunded, and an opaque historical account reference. Removing the active account does not make these records anonymous. Records are kept while the account or access is active, then become eligible for deletion seven years after the later of account deletion and the end of your subscriptions, except for a documented legal hold. A small pseudonymous closure record tracks eligibility; a daily process rechecks it before deletion. See the <a href="privacy.html#purchases">privacy policy</a>.</p>
+      <p>Deletion directly removes eligible scan records associated with the account. Some older retry records are removed through automatic cleanup instead. Automatic cleanup is enabled and expired-record deletion has been observed; physical deletion is asynchronous.</p>
+
+      <p>Restricted daily database backups and point-in-time recovery versions can retain a copy of deleted records for up to seven additional days. They are used for disaster recovery, and deletion requests must be reconciled before restored records can be used again. See the <a href="privacy.html">privacy policy</a>.</p>
+
+      <h2 id="starter-scans">Starter scans don't reset</h2>
+      <p>Deleting and recreating an account does not give you another introductory allowance. A keyed Apple-identity hash, introductory-scan usage and timestamps remain while the introductory offer is available, then are deleted when that offer is permanently retired. This minimal anti-abuse record is separate from your deleted account and purchase records.</p>
+
+      <h2>Cancel a subscription first</h2>
+      <p>Deleting your Cloud Assist account does not cancel a subscription with Apple, and a subscription can't be moved to a new Cloud Assist account. If you subscribe, cancel it in your Apple Account settings (<strong>Settings → your name → Subscriptions</strong> on iPhone) before you delete your account. Refunds are handled by Apple.</p>
+
+      <h2>What will stay local unless you separately choose otherwise</h2>
+      <ul class="checklist">
+        <li>Vehicle profiles, fuel, battery, and tire records stored on your device.</li>
+        <li>Photos and saved full-size photos stored on your device.</li>
+        <li>ZIP backups or PDF reports you previously shared or stored.</li>
+      </ul>
+      <p>Before deleting Cloud Assist access, export anything you want to keep. Mango Garage has a separate, clearly labeled <strong>Delete Local Mango Garage Data</strong> choice in Settings. It requires its own final confirmation and does not delete your Cloud Assist identity or server-side access.</p>
+
+      <h2>Delete local Mango Garage data</h2>
+      <ol>
+        <li>In the app, open <strong>Settings → Your Data → Delete Local Mango Garage Data</strong>.</li>
+        <li>Review the local vehicle, event, and photo counts.</li>
+        <li>Choose the destructive action and confirm once more.</li>
+      </ol>
+      <p>This removes vehicle profiles, fuel, battery, and tire records, their photos, vehicle photos, and retained full-quality originals from that device. It keeps app preferences, exports or backups you stored elsewhere, and Cloud Assist access. Local deletion cannot be undone.</p>
+
+      <h2>Delete your Cloud Assist account (when enabled)</h2>
+      <ol>
+        <li>Open <strong>Settings → Cloud Assist → Cloud Assist Access → Delete Cloud Assist Account</strong>.</li>
+        <li>Review what will be deleted, and export anything you want to keep. If you have a subscription, cancel it with Apple first.</li>
+        <li>Confirm by signing in with Apple again.</li>
+        <li>The app deletes your Cloud Assist account and signs you out, then offers the separate choice to delete local data.</li>
+      </ol>
+
+      <h2>Why an email request is not enough</h2>
+      <p>Deleting an account requires signing in with Apple again from the app, which an email cannot do safely. Please don't email Apple credentials, account identifiers, photos, or full vehicle-identification numbers.</p>
+      <p>If the released in-app deletion flow fails, it will show a retry and support option. For non-sensitive questions during private testing, email <a href="mailto:papayamedley.app@gmail.com?subject=Mango%20Garage%20Account%20Deletion%20Question">papayamedley.app@gmail.com</a>.</p>
+
+    </main>
+
+    <footer>
+      <p>© 2026 Matthew Fadoul · <a href="index.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+    </footer>
+  </div>
+</body>
+</html>
