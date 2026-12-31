@@ -1,4 +1,4 @@
-Mango Garage — App Review fuel-event sample
+Mango Garage — App Review fill-up sample
 Prepared December 5, 2026
 
 These are the three images selected for App Review. They are not the fictional Weekend Car data used for
@@ -9,7 +9,7 @@ USE ON AN IPHONE
    (in Safari, touch and hold the image and choose Save to Photos if offered).
    A ZIP attachment alone does not populate Photos; unzip/save its images first.
 2. In Mango Garage, create a sample car and choose Add Fuel. Add all three photos
-   to ONE fuel event. Do not select a receipt: this sample contains no receipt.
+   to ONE fill-up. Do not select a receipt: this sample contains no receipt.
 3. Choose Analyze Photos, connect with Apple if requested, review the upload
    confirmation, and then review/correct every suggestion before saving.
 4. Cloud Assist needs a compatible signed build, backend availability and scans.

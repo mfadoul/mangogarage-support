@@ -22,7 +22,7 @@ repository is public, including this file; keep planning notes elsewhere.
 
 ## App Review images
 
-[`reviewer-samples.html`](reviewer-samples.html) holds a sample fuel event for App
+[`reviewer-samples.html`](reviewer-samples.html) holds a sample fill-up for App
 Review. This builds a ZIP of the images with their metadata removed:
 
 ```sh
